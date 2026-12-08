@@ -4,6 +4,21 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [2.2.8](https://github.com/bauer-group/IP-Chrome-HeaderAuth/compare/v2.2.7...v2.2.8) (2026-12-08)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump the npm group across 1 directory with 2 updates ([#32](https://github.com/bauer-group/IP-Chrome-HeaderAuth/issues/32)) ([c6a694f](https://github.com/bauer-group/IP-Chrome-HeaderAuth/commit/c6a694fa26c5b5d0223ba372c5cd241ef35bc645))
+* **deps:** bump the npm group with 7 updates ([#33](https://github.com/bauer-group/IP-Chrome-HeaderAuth/issues/33)) ([ddac2e3](https://github.com/bauer-group/IP-Chrome-HeaderAuth/commit/ddac2e37083f4d54d3cb34ff5c1b9debd0526dc8))
+
+### 💄 UI/UX Improvements
+
+* **ci:** formatted the Dependabot maintenance caller with prettier ([241bd18](https://github.com/bauer-group/IP-Chrome-HeaderAuth/commit/241bd188264fda5d9e69c5ea7a37ac4ecdd11f61)), references [#32](https://github.com/bauer-group/IP-Chrome-HeaderAuth/issues/32)
+
+### 🔧 Maintenance
+
+* **deps:** updated cross-spawn to 7.1.2 ([772b322](https://github.com/bauer-group/IP-Chrome-HeaderAuth/commit/772b3224dcad12d9166698874b910f5ede27510c))
+
 ## [2.2.7](https://github.com/bauer-group/IP-Chrome-HeaderAuth/compare/v2.2.6...v2.2.7) (2026-11-23)
 
 ### 🐛 Bug Fixes
