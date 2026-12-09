@@ -4,6 +4,12 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [2.2.10](https://github.com/bauer-group/IP-Chrome-HeaderAuth/compare/v2.2.9...v2.2.10) (2026-12-09)
+
+### 🐛 Bug Fixes
+
+* **deps:** bump the npm group with 9 updates ([a26d488](https://github.com/bauer-group/IP-Chrome-HeaderAuth/commit/a26d48846212be722caf9cb84729d4bb8309eb76))
+
 ## [2.2.9](https://github.com/bauer-group/IP-Chrome-HeaderAuth/compare/v2.2.8...v2.2.9) (2026-12-09)
 
 ### 🐛 Bug Fixes
